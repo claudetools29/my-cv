@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mohamed Mahmoud Soliman – CV</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#8fd0ff">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f8ff;--ink:#141a4a;--card:#fff;--hot:#3b46e0;--sun:#ffc83d;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#10132e;--ink:#eef0ff;--card:#1b2048;--hot:#9aa2ff}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;padding:24px;max-width:640px;margin:auto}
+h1{font:700 clamp(2.1rem,11vw,3.6rem)/1.15 Unbounded,system-ui,sans-serif;padding:40px 0 16px}
+h1 span{display:block;animation:rise .7s backwards}
+h1 span:nth-child(2){animation-delay:.15s}
+h1 span:nth-child(3){animation-delay:.3s;color:var(--hot)}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}}
+nav{display:flex;gap:8px;margin:28px 0 16px;position:sticky;top:0;background:var(--bg);padding:10px 0}
+button{flex:1;font:600 .95rem Figtree,system-ui,sans-serif;padding:11px 4px;border:2px solid var(--ink);border-radius:99px;background:none;color:var(--ink);cursor:pointer;transition:.2s}
+button[aria-selected=true]{background:var(--sun);border-color:var(--sun);color:#141a4a}
+section{animation:rise .4s}
+section[hidden]{display:none}
+.item{display:block;background:var(--card);border-radius:18px;padding:18px;margin-bottom:12px;color:inherit;text-decoration:none;border-left:8px solid var(--hot);transition:transform .2s}
+a.item:hover,a.item:active{transform:translateX(6px) scale(1.01);border-color:var(--sun)}
+.item b{display:block;font-size:1.1rem}
+a.item u{color:var(--hot);font-weight:600}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+h1 span{animation:pop .8s cubic-bezier(.2,.8,.3,1) backwards}
+h1 span:nth-child(2){animation-delay:.15s}
+h1 span:nth-child(3){animation-delay:.3s}
+@keyframes pop{from{opacity:0;transform:translateX(-60px) rotate(-6deg)}}
+body{overflow-x:hidden}
+section{animation:none}
+section .item{animation:card .55s cubic-bezier(.2,.8,.3,1) backwards;animation-delay:calc(var(--i)*90ms)}
+@keyframes card{from{opacity:0;transform:translateY(40px) scale(.9)}}
+button:active{transform:scale(.92)}
+button[aria-selected=true]{animation:bounce .45s}
+@keyframes bounce{50%{transform:scale(1.1)}}
+.item:active{transform:scale(.97)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+body::before,body::after{content:"";position:fixed;z-index:-1;width:70vmax;height:70vmax;border-radius:50%;filter:blur(50px);opacity:.55;animation:float 12s ease-in-out infinite alternate;pointer-events:none}
+body::before{background:radial-gradient(circle,#5b6cff,transparent 70%);top:-20vmax;left:-25vmax}
+body::after{background:radial-gradient(circle,#ff7ac3,#ffc83d 45%,transparent 70%);bottom:-25vmax;right:-25vmax;animation-delay:-6s}
+@keyframes float{to{transform:translate(18vmax,12vmax) scale(1.2)}}
+.item,nav,button{background:linear-gradient(135deg,rgba(255,255,255,.55),rgba(255,255,255,.18));-webkit-backdrop-filter:blur(16px) saturate(180%);backdrop-filter:blur(16px) saturate(180%);border:1px solid rgba(255,255,255,.6);box-shadow:inset 0 1px 1px rgba(255,255,255,.8),0 8px 28px rgba(30,30,90,.15)}
+.item{border-radius:28px}
+nav{border-radius:99px;padding:6px;top:8px;z-index:2}
+a.item:hover,a.item:active{border-color:rgba(255,255,255,.95)}
+button[aria-selected=true]{background:rgba(255,200,61,.85);border-color:#fff}
+@media(prefers-color-scheme:dark){.item,nav,button{background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.05));border-color:rgba(255,255,255,.22);box-shadow:inset 0 1px 1px rgba(255,255,255,.3),0 8px 28px rgba(0,0,0,.35)}
+button[aria-selected=true]{background:rgba(255,200,61,.85)}}
+@media(prefers-reduced-motion:reduce){body::before,body::after{animation:none}}
+
+body{--x:50%;--y:0%}
+.item{position:relative;overflow:hidden;border-left-width:1px;-webkit-backdrop-filter:blur(22px) saturate(220%);backdrop-filter:blur(22px) saturate(220%);box-shadow:inset 1px 1px 2px rgba(255,255,255,.9),inset -1px -1px 2px rgba(255,255,255,.4),inset 0 0 24px rgba(255,255,255,.18),0 12px 32px rgba(30,30,90,.18)}
+.item::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(220px circle at var(--x) var(--y),rgba(255,255,255,.45),transparent 70%);opacity:0;transition:opacity .3s}
+.item:hover::before,.item:active::before{opacity:1}
+.item::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;pointer-events:none;transform:skewX(-20deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);animation:shine 6s ease-in-out infinite;animation-delay:calc(var(--i)*.4s)}
+@keyframes shine{0%,65%{left:-60%}100%{left:140%}}
+html{background:var(--bg)}
+body{background:transparent}
+body::before,body::after{opacity:.75}
+@media(prefers-color-scheme:dark){.item{box-shadow:inset 1px 1px 1px rgba(255,255,255,.35),inset 0 0 24px rgba(255,255,255,.06),0 12px 32px rgba(0,0,0,.4)}
+.item::after{background:linear-gradient(90deg,transparent,rgba(255,255,255,.12),transparent)}
+.item::before{background:radial-gradient(220px circle at var(--x) var(--y),rgba(255,255,255,.18),transparent 70%)}}
+@media(prefers-reduced-motion:reduce){.item::after{display:none}}
+
+nav button,nav button[aria-selected=true]{position:relative;z-index:1;background:none;border-color:transparent;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;animation:none}
+nav button[aria-selected=true]{color:#141a4a}
+.pill{position:absolute;top:6px;bottom:6px;left:6px;width:calc((100% - 28px)/3);border-radius:99px;pointer-events:none;background:linear-gradient(160deg,rgba(255,232,150,.95),rgba(255,200,61,.75));border:1px solid rgba(255,255,255,.85);box-shadow:inset 0 2px 3px rgba(255,255,255,.9),inset 0 -3px 8px rgba(255,160,0,.4),0 6px 18px rgba(255,190,40,.45);transition:transform .55s cubic-bezier(.3,.8,.3,1)}
+.pill.go{animation:squish .55s}
+@keyframes squish{45%{scale:1.04 .97}}
+@media(prefers-reduced-motion:reduce){.pill{transition:none;animation:none}}
+
+:root{--bg:#ececee;--ink:#111;--hot:#111}
+body::before{background:radial-gradient(circle,#8a8a90,transparent 70%)}
+body::after{background:radial-gradient(circle,#fff,#b4b4ba 45%,transparent 70%)}
+.item{border-left-color:rgba(255,255,255,.6)}
+h1 span:nth-child(3){color:var(--ink)}
+@media(prefers-color-scheme:dark){:root{--bg:#000;--ink:#f5f5f7;--hot:#f5f5f7}
+body::before{background:radial-gradient(circle,#55555c,transparent 70%)}
+body::after{background:radial-gradient(circle,#3a3a40,transparent 70%)}
+.item{border-left-color:rgba(255,255,255,.22)}}
+
+:root{--bg:#eef2ee;--ink:#23372f;--hot:#3f6b58}
+body::before{background:radial-gradient(circle,#9cc5ae,transparent 70%)}
+body::after{background:radial-gradient(circle,#e6d3b3,#b9d3cf 45%,transparent 70%)}
+body::before,body::after{animation-duration:20s}
+h1 span:nth-child(3){color:var(--hot)}
+nav button[aria-selected=true]{color:#17372a}
+.pill{background:linear-gradient(160deg,rgba(214,238,222,.95),rgba(150,197,170,.8));box-shadow:inset 0 2px 3px rgba(255,255,255,.9),0 6px 18px rgba(63,107,88,.25)}
+:focus-visible{outline-color:#6fa68a}
+@media(prefers-color-scheme:dark){:root{--bg:#111b18;--ink:#e6efe9;--hot:#a6d3bb}
+body::before{background:radial-gradient(circle,#2f5c49,transparent 70%)}
+body::after{background:radial-gradient(circle,#4a4432,#1f4442 45%,transparent 70%)}}
+
+/* light blue + shiny */
+:root{--bg:#e8f4ff;--ink:#0f2c4a;--hot:#2b86d9}
+body::before{background:radial-gradient(circle,#7cc4ff,transparent 70%)}
+body::after{background:radial-gradient(circle,#ffffff,#a8dcff 45%,transparent 70%)}
+h1 span:nth-child(3){color:var(--hot)}
+.item,nav{background:linear-gradient(135deg,rgba(255,255,255,.75),rgba(190,226,255,.3));border-color:rgba(255,255,255,.85);box-shadow:inset 1px 1px 2px #fff,inset -1px -1px 3px rgba(120,190,255,.45),0 12px 32px rgba(43,134,217,.22)}
+.item::after{background:linear-gradient(90deg,transparent,rgba(255,255,255,.7),transparent)}
+.item::before{background:radial-gradient(220px circle at var(--x) var(--y),rgba(255,255,255,.75),transparent 70%)}
+a.item:hover,a.item:active{border-color:#fff}
+nav button[aria-selected=true]{color:#0b2a4a}
+.pill{background:linear-gradient(160deg,rgba(255,255,255,.95),rgba(130,200,255,.85) 55%,rgba(90,175,250,.85));border-color:#fff;box-shadow:inset 0 2px 3px #fff,inset 0 -3px 8px rgba(43,134,217,.35),0 6px 18px rgba(43,134,217,.4)}
+:focus-visible{outline-color:#5ab0f5}
+@media(prefers-color-scheme:dark){:root{--bg:#0a1a2e;--ink:#e6f3ff;--hot:#8fd0ff}
+body::before{background:radial-gradient(circle,#1f6fb8,transparent 70%)}
+body::after{background:radial-gradient(circle,#4aa8f0,#12406e 45%,transparent 70%)}
+.item,nav{background:linear-gradient(135deg,rgba(150,210,255,.22),rgba(150,210,255,.06));border-color:rgba(190,230,255,.35);box-shadow:inset 1px 1px 1px rgba(255,255,255,.4),0 12px 32px rgba(0,0,0,.4)}
+.item::after{background:linear-gradient(90deg,transparent,rgba(190,230,255,.25),transparent)}
+.item::before{background:radial-gradient(220px circle at var(--x) var(--y),rgba(190,230,255,.3),transparent 70%)}}
+.cv{display:inline-block;margin-top:12px;padding:10px 18px;border-radius:99px;font-weight:600;text-decoration:none;color:var(--ink);border:1px solid rgba(255,255,255,.85);background:linear-gradient(135deg,rgba(255,255,255,.75),rgba(190,226,255,.35));box-shadow:inset 1px 1px 2px #fff,0 8px 20px rgba(43,134,217,.2)}
+</style>
+</head>
+<body>
+<h1><span>Mohamed</span><span>Mahmoud</span><span>Soliman</span></h1>
+<p>Applying for the Student Council Media Team. I am a student who enjoys building things with code and finding new ways to solve problems. I want to help students stay informed and involved.</p>
+<a class="cv" href="Mohamed_Mahmoud_Soliman_CV.pdf" target="_blank" rel="noopener">Download my CV (PDF)</a>
+
+<nav role="tablist">
+<span class="pill" aria-hidden="true"></span>
+<button role="tab" data-t="certs" aria-selected="true">Certificates</button>
+<button role="tab" data-t="skills" aria-selected="false">Skills</button>
+<button role="tab" data-t="ideas" aria-selected="false">My ideas</button>
+</nav>
+
+<section id="certs"></section>
+
+<section id="skills" hidden>
+<div class="item"><b>Communication and teamwork</b>Sharing news clearly and working with others.</div>
+<div class="item"><b>Creativity and problem-solving</b>Finding new ways to do things.</div>
+<div class="item"><b>Coding</b>Python, C++, web and app development.</div>
+<div class="item"><b>CapCut</b>2 years of experience editing videos.</div>
+<div class="item"><b>Canva</b>1 year of experience making designs.</div>
+<a class="item" href="https://claudetools29.github.io/my-salah/" target="_blank" rel="noopener"><b>Prayer Tracker</b>A web app I made for tracking daily prayers.<br><u>Open the app</u></a>
+</section>
+
+<section id="ideas" hidden>
+<div class="item"><b>Suggestion box</b>Students send ideas and the council replies every month.</div>
+<div class="item"><b>Activity group</b>A group where the media team shares photos from every event and informs students about every upcoming event.</div>
+</section>
+
+<script>
+const certs=[
+["C++ Excellence","February 2025",100,"bngCOKFcM3wqL"],
+["Web Development","June 2024",100,"dQopjHHjG3uBK"],
+["Python, Beginner Level","May 2023",1000,"Wnz8dm7lheDIA"],
+["App Development","December 2022",1000,"mr6A9CA2CcXL1"],
+["Block Based Coding Foundation","August 2022",100,"IW7qYk99B3i3d"]];
+document.getElementById('certs').innerHTML=certs.map(([n,d,t,id])=>
+`<a class="item" href="https://link.brightchamps.com/${id}" target="_blank" rel="noopener"><b>${n}</b>BrightCHAMPS, ${d}. Top ${t} students worldwide.<br><u>Verify certificate</u></a>`).join('');
+document.querySelectorAll('section').forEach(s=>s.querySelectorAll('.item').forEach((c,i)=>c.style.setProperty('--i',i)));
+['pointermove','pointerdown'].forEach(t=>document.addEventListener(t,e=>{
+const c=e.target.closest('.item');if(!c)return;const r=c.getBoundingClientRect();
+c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px');}));
+const tabs=document.querySelectorAll('[role=tab]');
+const pill=document.querySelector('.pill');
+tabs.forEach((b,i)=>b.addEventListener('click',()=>{
+pill.style.transform=`translateX(calc(${i*100}% + ${i*8}px))`;
+pill.classList.remove('go');void pill.offsetWidth;pill.classList.add('go');}));
+tabs.forEach(b=>b.onclick=()=>tabs.forEach(x=>{
+x.setAttribute('aria-selected',x===b);
+document.getElementById(x.dataset.t).hidden=x!==b;
+}));
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>
